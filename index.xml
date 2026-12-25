@@ -35,22 +35,4 @@
  /&gt;
  &lt;/a&gt;
  &lt;figcaption&gt;微信二维码&lt;/figcaption&gt;
-&lt;/figure&gt;</description></item><item><title>面经（持续更新）</title><link>https://whitea029.github.io/mianjing/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://whitea029.github.io/mianjing/</guid><description>&lt;h2 id="日常实习"&gt;日常实习&lt;/h2&gt;
-&lt;h3 id="字节-中台"&gt;字节-中台&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;SSE介绍、包结构、http chunked&lt;/li&gt;
-&lt;li&gt;redis作为消息队列和 mysql 落库的分布式事务问题&lt;/li&gt;
-&lt;li&gt;TCP和UDP的区别&lt;/li&gt;
-&lt;li&gt;一个服务器能承载多少个TCP连接&lt;/li&gt;
-&lt;li&gt;TCP是怎么控制流量的&lt;/li&gt;
-&lt;li&gt;多进程和多线程的关系和区别以及使用场景&lt;/li&gt;
-&lt;li&gt;golang 字符串转化成byte数组会发生内存拷贝么&lt;/li&gt;
-&lt;li&gt;如何优化golang GC&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3 id="minimax-服务端"&gt;Minimax-服务端&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;乐观锁与分布式锁&lt;/li&gt;
-&lt;li&gt;分布式锁的实现细节&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3 id="华为一面"&gt;华为一面&lt;/h3&gt;
-&lt;p&gt;面试官迟到15分钟😅&lt;/p&gt;</description></item></channel></rss>
+&lt;/figure&gt;</description></item></channel></rss>
